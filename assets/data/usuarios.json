@@ -1,0 +1,25 @@
+{
+  "usuarios": [
+    {"id": 1, "nome": "Alexandre Silva", "email": "alexandre.silva@carris.pt"},
+    {"id": 2, "nome": "Ana Costa", "email": "ana.costa@carris.pt"},
+    {"id": 3, "nome": "Bruno Santos", "email": "bruno.santos@carris.pt"},
+    {"id": 4, "nome": "Carla Oliveira", "email": "carla.oliveira@carris.pt"},
+    {"id": 5, "nome": "Daniel Ferreira", "email": "daniel.ferreira@carris.pt"},
+    {"id": 6, "nome": "Eduarda Martins", "email": "eduarda.martins@carris.pt"},
+    {"id": 7, "nome": "Fábio Rodrigues", "email": "fabio.rodrigues@carris.pt"},
+    {"id": 8, "nome": "Gabriela Sousa", "email": "gabriela.sousa@carris.pt"},
+    {"id": 9, "nome": "Hugo Alves", "email": "hugo.alves@carris.pt"},
+    {"id": 10, "nome": "Inês Pereira", "email": "ines.pereira@carris.pt"},
+    {"id": 11, "nome": "João Lima", "email": "joao.lima@carris.pt"},
+    {"id": 12, "nome": "Kátia Gomes", "email": "katia.gomes@carris.pt"},
+    {"id": 13, "nome": "Luís Carvalho", "email": "luis.carvalho@carris.pt"},
+    {"id": 14, "nome": "Maria Fernandes", "email": "maria.fernandes@carris.pt"},
+    {"id": 15, "nome": "Nuno Ribeiro", "email": "nuno.ribeiro@carris.pt"},
+    {"id": 16, "nome": "Olga Monteiro", "email": "olga.monteiro@carris.pt"},
+    {"id": 17, "nome": "Paulo Correia", "email": "paulo.correia@carris.pt"},
+    {"id": 18, "nome": "Rita Mendes", "email": "rita.mendes@carris.pt"},
+    {"id": 19, "nome": "Sérgio Nunes", "email": "sergio.nunes@carris.pt"},
+    {"id": 20, "nome": "Teresa Lopes", "email": "teresa.lopes@carris.pt"}
+  ]
+}
+

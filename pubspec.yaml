@@ -1,0 +1,52 @@
+name: carris_motorista
+description: A new Flutter project.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+  cupertino_icons: ^1.0.2
+  http: ^1.1.0
+  shared_preferences: ^2.5.3
+  flutter_svg: ^2.0.9
+  device_info_plus: ^9.1.2
+  uuid: ^4.3.3
+  image_picker: ^1.0.7
+  video_player: ^2.7.0
+  url_launcher: ^6.2.5
+  firebase_core: ^4.7.0
+  firebase_messaging: ^16.2.0
+  app_links: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/images/
+    - assets/fonts/
+    - assets/data/
+
+  
+  # Configurações de fontes
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
